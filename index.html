@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOOX — Collect. Discover. Belong.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <a href="#/" class="logo" data-link><img src="assets/logo-white.png" alt="NOOX"></a>
+  <nav class="main-nav">
+    <a href="#/" data-link data-nav="home">HOME</a>
+    <a href="#/collections" data-link data-nav="collections">COLLECTIONS</a>
+    <a href="#/collections" data-link data-nav="products">PRODUCTS</a>
+    <a href="#/story" data-link data-nav="story">STORY</a>
+    <a href="#/member" data-link data-nav="membership">MEMBERSHIP</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchBtn" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <a href="#/member" data-link class="icon-btn" aria-label="Account">
+      <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </a>
+    <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 8h12l-1 12H7L6 8z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 8a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ SEARCH OVERLAY ============ -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-inner">
+    <input type="text" placeholder="搜索系列、产品、编号…" id="searchInput">
+    <button class="search-close" id="searchClose">✕</button>
+  </div>
+</div>
+
+<!-- ============ APP ROOT ============ -->
+<main id="app"></main>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>购物车 / CART</h3>
+    <button id="cartClose">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>合计</span><span id="cartTotal">¥0</span></div>
+    <button class="btn-primary full">去结算 CHECKOUT</button>
+  </div>
+</div>
+<div class="overlay-mask" id="mask"></div>
+
+<!-- ============ FOOTER ============ -->
+<footer id="site-footer">
+  <div class="foot-grid">
+    <div class="foot-col brand">
+      <span class="logo small"><img src="assets/logo-white.png" alt="NOOX"></span>
+      <p>Collect. Discover. Belong.<br>收藏感动，探索无界，属于你的世界。</p>
+    </div>
+    <div class="foot-col">
+      <h4>EXPLORE</h4>
+      <a href="#/collections" data-link>Collections</a>
+      <a href="#/collections" data-link>New Arrivals</a>
+      <a href="#/member" data-link>Members Only</a>
+    </div>
+    <div class="foot-col">
+      <h4>ABOUT</h4>
+      <a href="#/story" data-link>Our Story</a>
+      <a href="#/story" data-link>Craftsmanship</a>
+      <a href="#/story" data-link>Sustainability</a>
+    </div>
+    <div class="foot-col">
+      <h4>FOLLOW</h4>
+      <a href="#/">Instagram</a>
+      <a href="#/">Weibo</a>
+      <a href="#/">Discord</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© NOOX. ALL RIGHTS RESERVED.</span>
+    <span>Suisse Intl · Web Design System</span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
